@@ -45,15 +45,22 @@ Follow the steps below to successfully run the project on your system.
 - VS Code (recommended)
 
 Check Python version:
-```bash
 python --version
+
 git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
 cd YOUR_REPO_NAME
+
 python -m venv venv
+
 venv\Scripts\activate (for windows)
+
 source venv/bin/activate (for macOS)
+
 python -m pip install --upgrade pip
+
 pip install opencv-python mediapipe==0.10.9 numpy
+
 python rps_hand_ai_main.py
 
 ## 🎮 How to Play the Game
