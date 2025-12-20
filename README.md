@@ -46,20 +46,37 @@ Follow the steps below to successfully run the project on your system.
 
 Check Python version:
 python --version
+## ▶️ Steps to Run the Project (Step-by-Step)
 
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+### 1️⃣ Clone the Repository
 
-cd YOUR_REPO_NAME
+git clone https://github.com/Jaisica77/VisualGame_rock_paper_scissors-.git
+
+###2️⃣ Go to the Project Directory bash
+
+cd VisualGame_rock_paper_scissors-
+
+###3️⃣ Create a Virtual Environment
 
 python -m venv venv
 
-venv\Scripts\activate (for windows)
+###4️⃣ Activate the Virtual Environment
+for Windows
+venv\Scripts\activate
 
-source venv/bin/activate (for macOS)
+for Linux / macOS
+source venv/bin/activate
 
+###5️⃣ Upgrade pip (Recommended)
 python -m pip install --upgrade pip
 
-pip install opencv-python mediapipe==0.10.9 numpy
+###6️⃣ Install Required Libraries one by one:
+
+pip install opencv-python
+pip install mediapipe
+pip install numpy
+
+###7️⃣ Run the Application
 
 python rps_hand_ai_main.py
 
