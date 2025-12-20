@@ -52,9 +52,6 @@ python --version
 
 git clone https://github.com/Jaisica77/VisualGame_rock_paper_scissors-.git
 
-### 2️⃣ Go to the Project Directory bash
-
-cd VisualGame_rock_paper_scissors-
 
 ### 3️⃣ Create a Virtual Environment
 
@@ -82,6 +79,47 @@ pip install mediapipe
 pip install numpy
 
 ### 7️⃣ Run the Application
+
+python rps_hand_ai_main.py
+
+# Common Error & Fix (MediaPipe Issue)
+
+If you encounter the following error:
+
+AttributeError: module 'mediapipe' has no attribute 'solutions'
+
+
+## Follow these steps to fix it:
+
+🔧 Fix Steps
+
+Ensure there is no file or folder named mediapipe inside the project directory.
+
+### 1.Completely uninstall MediaPipe:(2 times)
+
+pip uninstall mediapipe -y
+
+pip uninstall mediapipe -y
+
+
+### 2.Clear pip cache:
+
+pip cache purge
+
+
+### 3.Install a stable MediaPipe version:
+
+pip install mediapipe==0.10.9
+
+
+### 4.Verify the installation:
+
+python -c "import mediapipe as mp; print(mp.solutions.hands)"
+
+
+If this command prints a valid output, MediaPipe is installed correctly.
+
+### 5.Then run the application again:
 
 python rps_hand_ai_main.py
 
