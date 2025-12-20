@@ -52,31 +52,31 @@ python --version
 
 git clone https://github.com/Jaisica77/VisualGame_rock_paper_scissors-.git
 
-###2️⃣ Go to the Project Directory bash
+### 2️⃣ Go to the Project Directory bash
 
 cd VisualGame_rock_paper_scissors-
 
-###3️⃣ Create a Virtual Environment
+### 3️⃣ Create a Virtual Environment
 
 python -m venv venv
 
-###4️⃣ Activate the Virtual Environment
+### 4️⃣ Activate the Virtual Environment
 for Windows
 venv\Scripts\activate
 
 for Linux / macOS
 source venv/bin/activate
 
-###5️⃣ Upgrade pip (Recommended)
+### 5️⃣ Upgrade pip (Recommended)
 python -m pip install --upgrade pip
 
-###6️⃣ Install Required Libraries one by one:
+### 6️⃣ Install Required Libraries one by one:
 
 pip install opencv-python
 pip install mediapipe
 pip install numpy
 
-###7️⃣ Run the Application
+### 7️⃣ Run the Application
 
 python rps_hand_ai_main.py
 
